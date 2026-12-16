@@ -1,0 +1,24 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: DiscDock
+
+Files: *
+Copyright: 2026 davidebocca2003-boop
+License: MIT
+
+Files: OrbisPkgTool.dll
+Copyright: 2026 pearlxcore and contributors
+License: MIT
+Comment: Source revision 3de6da849b64a8ad0d5ba00dd4e8919934b868b0 is supplied in the engine-sources release asset.
+
+Files: LibOrbisPkg.dll
+Copyright: 2018-2020 Maxton and contributors
+License: LGPL-3
+Comment: Source revision 643477263b2644e0803e0f58b8726ea4e3f3b7d4 and the build wrapper are supplied in the engine-sources release asset. LibOrbisPkg.dll is a separate, replaceable assembly.
+
+License: MIT
+ The complete license and copyright notices are installed as
+ /usr/share/doc/discdock/LICENSE and /usr/share/doc/discdock/licenses/OrbisPkgTool.txt.
+
+License: LGPL-3
+ The complete GNU Lesser General Public License version 3 is installed as
+ /usr/share/doc/discdock/licenses/LibOrbisPkg.txt, alongside GPL-3.0.txt.

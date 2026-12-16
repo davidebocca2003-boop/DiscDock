@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>LibOrbisPkg</AssemblyName>
+    <DefineConstants>$(DefineConstants);CORE</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <UpstreamDir>$(MSBuildProjectDirectory)/../../upstream/LibOrbisPkg</UpstreamDir>
+    <SourceDir>$(UpstreamDir)/LibOrbisPkg</SourceDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(SourceDir)/**/*.cs"
+      Exclude="$(SourceDir)/Properties/**;$(SourceDir)/bin/**;$(SourceDir)/obj/**;$(SourceDir)/PKG/PkgProperties.cs;$(SourceDir)/PFS/PfsProperties.cs;$(SourceDir)/PFS/FSTree.cs" />
+    <Compile Include="$(UpstreamDir)/../generated/LibOrbisPkg*.cs" Link="Generated/%(Filename)%(Extension)" />
+    <None Include="$(UpstreamDir)/LICENSE.txt" Link="licenses/LibOrbisPkg.txt"
+      CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="CheckUpstream" BeforeTargets="CoreCompile" Condition="!Exists('$(SourceDir)/PKG/PkgBuilder.cs')">
+    <Error Text="LibOrbisPkg sources are missing. Run python3 tools/build.py." />
+  </Target>
+  <Target Name="CheckGeneratedAdapter" BeforeTargets="CoreCompile"
+    Condition="!Exists('$(UpstreamDir)/../generated/LibOrbisPkgPkgProperties.cs')">
+    <Error Text="Run python3 tools/build.py to prepare the LibOrbisPkg adapter." />
+  </Target>
+</Project>

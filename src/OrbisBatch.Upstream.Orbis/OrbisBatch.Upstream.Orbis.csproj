@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>OrbisPkgTool</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UpstreamDir>$(MSBuildProjectDirectory)/../../upstream/OrbisPkgTool</UpstreamDir>
+    <SourceDir>$(UpstreamDir)/OrbisPkgTool</SourceDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(SourceDir)/**/*.cs"
+      Exclude="$(SourceDir)/Program.cs;$(SourceDir)/Pfs/PFSCWriter.cs;$(SourceDir)/Pkg/PkgValidator.cs;$(SourceDir)/bin/**;$(SourceDir)/obj/**;$(SourceDir)/OrbisPkgTool.Gui/**;$(SourceDir)/OrbisPkgTool.Tests/**" />
+    <Compile Include="$(UpstreamDir)/../generated/PFSCWriter.cs;$(UpstreamDir)/../generated/PkgValidator.cs" />
+    <InternalsVisibleTo Include="OrbisBatch.Core" />
+    <None Include="$(UpstreamDir)/LICENSE" Link="licenses/OrbisPkgTool.txt"
+      CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="CheckUpstream" BeforeTargets="CoreCompile" Condition="!Exists('$(SourceDir)/Pkg/PkgBuilder.cs')">
+    <Error Text="OrbisPkgTool sources are missing. Run python3 tools/build.py." />
+  </Target>
+</Project>

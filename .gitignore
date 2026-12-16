@@ -1,0 +1,6 @@
+bin/
+obj/
+upstream/
+__pycache__/
+dist/
+/release/

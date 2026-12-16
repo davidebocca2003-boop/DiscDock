@@ -1,0 +1,16 @@
+Fixtures created: /tmp/tmp.MiWnjReyJy/fixture
+OrbisPkgTool gp4gen "/tmp/tmp.MiWnjReyJy/fixture/mixed dumps/base" --out /tmp/tmp.MiWnjReyJy/fixture/base-upstream.gp4
+Process could not start: [Errno 2] No such file or directory: 'OrbisPkgTool'
+OrbisPkgTool build /tmp/tmp.MiWnjReyJy/fixture/probe-base.gp4 "/tmp/tmp.MiWnjReyJy/fixture/mixed dumps/base" --out /tmp/tmp.MiWnjReyJy/fixture/base.pkg
+Process could not start: [Errno 2] No such file or directory: 'OrbisPkgTool'
+base: build=None, PKG exists=False
+OrbisPkgTool gp4gen "/tmp/tmp.MiWnjReyJy/fixture/mixed dumps/patch" --patch --out /tmp/tmp.MiWnjReyJy/fixture/patch-upstream.gp4
+Process could not start: [Errno 2] No such file or directory: 'OrbisPkgTool'
+OrbisPkgTool build /tmp/tmp.MiWnjReyJy/fixture/probe-patch.gp4 "/tmp/tmp.MiWnjReyJy/fixture/mixed dumps/patch" --out /tmp/tmp.MiWnjReyJy/fixture/patch.pkg
+Process could not start: [Errno 2] No such file or directory: 'OrbisPkgTool'
+patch: build=None, PKG exists=False
+OrbisPkgTool gp4gen "/tmp/tmp.MiWnjReyJy/fixture/mixed dumps/audio pack" --out "/tmp/tmp.MiWnjReyJy/fixture/audio pack-upstream.gp4"
+Process could not start: [Errno 2] No such file or directory: 'OrbisPkgTool'
+OrbisPkgTool build "/tmp/tmp.MiWnjReyJy/fixture/probe-audio pack.gp4" "/tmp/tmp.MiWnjReyJy/fixture/mixed dumps/audio pack" --out "/tmp/tmp.MiWnjReyJy/fixture/audio pack.pkg"
+Process could not start: [Errno 2] No such file or directory: 'OrbisPkgTool'
+audio pack: build=None, PKG exists=False

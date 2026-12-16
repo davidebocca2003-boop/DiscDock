@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=DiscDock
+GenericName=PS4 Package Workspace
+Comment=Build and verify PS4 packages from dumps, GP4 projects and classic discs
+Exec=discdock %F
+Icon=discdock
+Terminal=false
+StartupWMClass=discdock
+Categories=Utility;FileTools;
+Keywords=PS4;PS1;PS2;PSP;Classics;PKG;GP4;batch;package;

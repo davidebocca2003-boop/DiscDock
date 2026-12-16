@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>DiscDock</title>
+  <defs>
+    <linearGradient id="disc" x2="1" y2="1">
+      <stop stop-color="#bffaf3"/><stop offset=".48" stop-color="#60e4ce"/><stop offset="1" stop-color="#6f9aff"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="31" fill="#122434"/>
+  <circle cx="64" cy="55" r="44" fill="url(#disc)"/>
+  <circle cx="64" cy="55" r="17" fill="#122434"/>
+  <circle cx="64" cy="55" r="7" fill="#c7fff6"/>
+  <path d="M37 53a27 27 0 0 1 25-25M91 57a27 27 0 0 1-25 25" stroke="#fff" opacity=".8" fill="none" stroke-width="5" stroke-linecap="round"/>
+  <path d="M14 78h34l9 9h14l9-9h34v23q0 12-12 12H26q-12 0-12-12z" fill="#122434"/>
+  <path d="M17 85h27l10 10h20l10-10h27v15q0 9-9 9H26q-9 0-9-9z" fill="#8cafef"/>
+</svg>
